@@ -1,3 +1,12 @@
+# Deprecated
+
+This repository is no longer supported.
+
+See https://pyrs.dev
+
+---
+
+
 <div align="center">
   <img src="assets/logo.svg" alt="PYRS logo — Sierpiński triangle" width="400">
 </div>
